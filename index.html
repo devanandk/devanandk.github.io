@@ -1,279 +1,215 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<!doctype html>
+<html lang="en" data-room>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Devanand K — Career Quest | Banking Technologist & Cloud-native Architect</title>
-  <meta name="description" content="Interactive portfolio of Devanand K — Banking Technologist, Enterprise Integration Specialist, Cloud-native Architect and AI Explorer with 13+ years of experience. Explore the quest log, level up, and unlock achievements.">
-  <meta name="author" content="Devanand K">
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Devanand K — Career Quest">
-  <meta property="og:description" content="An interactive, gamified portfolio. Explore 13+ years of banking technology, earn XP, and unlock achievements.">
-  <meta property="og:url" content="https://devanandk.github.io">
-  <meta property="og:image" content="https://devanandk.github.io/assets/images/og-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Devanand K — Career Quest">
-  <meta name="twitter:description" content="An interactive, gamified portfolio. Explore 13+ years of banking technology, earn XP, and unlock achievements.">
-  <meta name="twitter:image" content="https://devanandk.github.io/assets/images/og-card.png">
-
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Devanand K",
-    "jobTitle": "Deputy Manager (Systems), State Bank of India",
-    "description": "Banking Technologist | Enterprise Integration | Cloud-native Architect | AI Explorer",
-    "email": "mailto:devanand1234@gmail.com",
-    "url": "https://devanandk.github.io",
-    "sameAs": [
-      "https://www.linkedin.com/in/devanandkmenon",
-      "https://github.com/devanandk"
-    ],
-    "address": { "@type": "PostalAddress", "addressLocality": "Navi Mumbai", "addressCountry": "IN" },
-    "alumniOf": "Anna University, Chennai"
-  }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devanand K · Banking systems architect and agentic engineer</title>
+<meta name="description" content="I&rsquo;m Devanand K, a technical architect with 14 years in enterprise software. I build banking systems used in 20+ countries, and I build them with agentic engineering: spec-driven and test-driven development with AI agents.">
+<link rel="canonical" href="https://devanandk.github.io/">
+<meta name="theme-color" content="#0f2a22">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Devanand K · Banking systems architect and agentic engineer">
+<meta property="og:description" content="I&rsquo;m Devanand K, a technical architect with 14 years in enterprise software. I build banking systems used in 20+ countries, and I build them with agentic engineering: spec-driven and test-driven development with AI agents.">
+<meta property="og:url" content="https://devanandk.github.io/">
+<meta property="og:image" content="https://devanandk.github.io/assets/images/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/literata-var.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var d=document.documentElement,t,m;try{t=localStorage.getItem('theme');m=localStorage.getItem('mode')}catch(e){}
+if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.theme=t;
+if(d.hasAttribute('data-room')){var ok=location.protocol!=='file:'&&'WebGL2RenderingContext' in window&&!/[?&]lite\b/.test(location.search)&&!matchMedia('(prefers-reduced-data: reduce)').matches;
+d.dataset.mode=d.dataset.want=ok&&m!=='lite'?'room':'lite'}})();</script>
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Devanand K","url":"https://devanandk.github.io/","jobTitle":"Technical Architect","description":"Banking Technology Architect and Agentic Engineer","knowsAbout":["Banking systems architecture","Agentic engineering","Spec-driven development","Test-driven development","Java","Spring Boot","Kubernetes","Enterprise integration"],"address":{"@type":"PostalAddress","addressLocality":"Navi Mumbai","addressCountry":"IN"},"sameAs":["https://linkedin.com/in/devanandkmenon","https://github.com/devanandk"]}</script>
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
+<a class="skip" href="#top">Skip to content</a>
 
-  <!-- ===================== HUD ===================== -->
-  <header class="hud">
-    <div class="hud-inner">
-      <a href="#top" class="hud-logo">dev<span class="accent">@</span>nand<span class="accent">:~$</span></a>
-
-      <nav aria-label="Main navigation" style="display: contents;">
-        <ul class="nav-links" id="nav-links">
-          <li><a href="#about">Profile</a></li>
-          <li><a href="#skills">Skill Tree</a></li>
-          <li><a href="#experience">Quest Log</a></li>
-          <li><a href="#projects">Side Quests</a></li>
-          <li><a href="#boss">Boss Fight</a></li>
-          <li><a href="#achievements">Achievements</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="hud-stats">
-        <span class="hud-level" id="hud-level">LV 1</span>
-        <div class="xp-wrap">
-          <div class="xp-bar" role="progressbar" aria-label="Exploration XP">
-            <div class="xp-fill" id="xp-fill"></div>
-          </div>
-          <span class="xp-label" id="xp-label">0 XP</span>
-        </div>
-        <a class="hud-ach" href="#achievements" title="Achievements">🏆 <span id="hud-achievements">0/0</span></a>
-        <button class="icon-btn" data-open-terminal aria-label="Open terminal" title="Open terminal">⌨️</button>
-        <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme">
-          <span class="theme-icon-dark">☀️</span><span class="theme-icon-light">🌙</span>
-        </button>
-        <button class="icon-btn" id="nav-burger" aria-label="Toggle menu" aria-expanded="false">☰</button>
-      </div>
+<header class="bar">
+  <a class="bar__name" href="#top">Devanand K</a>
+  <div class="bar__tools">
+    <a class="bar__link" href="resume.html">Résumé</a>
+    <div class="seg" role="group" aria-label="Lighting">
+      <button type="button" data-theme-set="light" aria-pressed="false">Day</button>
+      <button type="button" data-theme-set="dark" aria-pressed="false">Night</button>
     </div>
-  </header>
-
-  <main id="top">
-    <!-- ===================== HERO ===================== -->
-    <section class="hero" aria-label="Introduction">
-      <div class="container hero-inner">
-        <div>
-          <button class="press-start" id="press-start">▶ Press start to explore</button>
-          <h1>Devanand K</h1>
-          <p class="hero-role"><span id="typed-role"></span><span class="cursor">▍</span></p>
-          <p class="print-only print-title">Banking Technologist · Enterprise Integration · Cloud-native Architect · AI Explorer</p>
-          <p class="print-only print-contact">devanand1234@gmail.com · linkedin.com/in/devanandkmenon · github.com/devanandk · Navi Mumbai, India</p>
-          <p class="hero-pitch">
-            13+ years crafting enterprise solutions — from full-stack applications to
-            cloud-native systems powering international banking operations for India's
-            largest bank. This portfolio is a game: explore, earn XP, and unlock
-            achievements while you get to know me.
-          </p>
-          <div class="hero-cta">
-            <a href="#about" class="btn btn-primary">⚔️ Begin Quest</a>
-            <a href="#contact" class="btn btn-ghost">📨 Skip to Contact</a>
-          </div>
-          <p class="hero-hint" id="hero-hint">Hint: press <kbd>`</kbd> for the terminal · old-school cheat codes work here</p>
-        </div>
-
-        <aside class="player-card" aria-label="Character sheet">
-          <h3>// Character Sheet</h3>
-          <div class="pc-row"><span class="k">Name</span><span class="v">Devanand K</span></div>
-          <div class="pc-row"><span class="k">Class</span><span class="v">Enterprise Architect</span></div>
-          <div class="pc-row"><span class="k">Level</span><span class="v"><span class="pc-level">13</span></span></div>
-          <div class="pc-row"><span class="k">Guild</span><span class="v">State Bank of India · GITC</span></div>
-          <div class="pc-row"><span class="k">Base</span><span class="v">Navi Mumbai, India</span></div>
-          <div class="pc-row"><span class="k">Main Weapons</span><span class="v">Java · Spring Boot · K8s</span></div>
-          <div class="pc-row"><span class="k">Special Ability</span><span class="v">700+ reports/day</span></div>
-          <div class="pc-row"><span class="k">Current Quest</span><span class="v">Cloud-native LLMS</span></div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ===================== ABOUT ===================== -->
-    <section id="about" aria-label="Character profile">
-      <div class="container">
-        <p class="section-kicker">Chapter 01 · Character Profile</p>
-        <h2 class="section-title">The Story So Far</h2>
-        <p class="section-sub">Every good game starts with lore. Here's mine.</p>
-
-        <div class="about-grid">
-          <div>
-            <p class="about-summary" id="about-summary"></p>
-            <div class="traits-grid" id="traits-grid"></div>
-          </div>
-          <div>
-            <div class="side-panel">
-              <h3>Language Proficiencies</h3>
-              <ul id="languages-list"></ul>
-            </div>
-            <div class="side-panel">
-              <h3>Badges &amp; Certifications</h3>
-              <ul id="certs-list"></ul>
-            </div>
-            <div class="side-panel">
-              <h3>Training Grounds</h3>
-              <ul id="education-list"></ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="hobbies-grid" id="hobbies-grid"></div>
-      </div>
-    </section>
-
-    <!-- ===================== STATS ===================== -->
-    <section class="stats-strip" aria-label="Career statistics">
-      <div class="container">
-        <div class="stats-grid" id="stats-grid"></div>
-      </div>
-    </section>
-
-    <!-- ===================== SKILLS ===================== -->
-    <section id="skills" aria-label="Skill tree">
-      <div class="container">
-        <p class="section-kicker">Chapter 02 · Skill Tree</p>
-        <h2 class="section-title">Abilities &amp; Specializations</h2>
-        <p class="section-sub">Six branches, levelled over 13 years. Click a branch to inspect its skills — exploring grants XP.</p>
-        <div class="skills-grid" id="skills-grid"></div>
-      </div>
-    </section>
-
-    <!-- ===================== EXPERIENCE ===================== -->
-    <section id="experience" aria-label="Career history">
-      <div class="container">
-        <p class="section-kicker">Chapter 03 · Quest Log</p>
-        <h2 class="section-title">Campaign History</h2>
-        <p class="section-sub">The main storyline — from tutorial level to the current campaign. Open each chapter to read the full quest log.</p>
-        <div class="quest-log" id="quest-log"></div>
-      </div>
-    </section>
-
-    <!-- ===================== PROJECTS ===================== -->
-    <section id="projects" aria-label="Projects">
-      <div class="container">
-        <p class="section-kicker">Chapter 04 · Side Quests</p>
-        <h2 class="section-title">Notable Missions</h2>
-        <p class="section-sub">Rarity reflects scale and impact. Click any card to inspect mission details.</p>
-
-        <div class="project-filters" id="project-filters" role="group" aria-label="Filter projects by rarity">
-          <button class="active" data-filter="all">All</button>
-          <button data-filter="legendary">⭐ Legendary</button>
-          <button data-filter="epic">💜 Epic</button>
-          <button data-filter="rare">💙 Rare</button>
-          <button data-filter="common">🤍 Common</button>
-        </div>
-
-        <div class="projects-grid" id="projects-grid"></div>
-        <p class="projects-hint">Inspect 5 missions to earn the Mission Specialist achievement.</p>
-      </div>
-    </section>
-
-    <!-- ===================== BOSS FIGHT ===================== -->
-    <section id="boss" aria-label="Boss fight quiz">
-      <div class="container">
-        <p class="section-kicker">Chapter 05 · Boss Fight</p>
-        <h2 class="section-title">The Final Interview</h2>
-        <p class="section-sub">Think you know me by now? The Interview Dragon has 5 HP — every correct answer lands a hit. Three wrong answers and your candidacy goes up in flames. Everything you need is on this page.</p>
-        <div class="boss-arena" id="boss-arena"></div>
-      </div>
-    </section>
-
-    <!-- ===================== ACHIEVEMENTS ===================== -->
-    <section id="achievements" aria-label="Achievements">
-      <div class="container">
-        <p class="section-kicker">Chapter 06 · Trophy Room</p>
-        <h2 class="section-title">Your Achievements</h2>
-        <p class="achievements-summary" id="achievements-summary"></p>
-        <div class="achievements-grid" id="achievements-grid"></div>
-        <div class="reset-row">
-          <button id="reset-progress">↺ New Game (reset progress)</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== CONTACT ===================== -->
-    <section id="contact" aria-label="Contact">
-      <div class="container">
-        <div class="contact-card">
-          <p class="section-kicker">Final Chapter · Join My Party</p>
-          <h2>Let's Build Something Together</h2>
-          <p>
-            Interested in enterprise architecture, AI innovations, or just want to exchange
-            book recommendations? My inbox is an open quest board.
-          </p>
-          <div class="contact-links">
-            <a class="btn btn-primary" data-contact href="mailto:devanand1234@gmail.com">📧 Send a Message</a>
-            <a class="btn btn-ghost" data-contact href="https://www.linkedin.com/in/devanandkmenon" target="_blank" rel="noopener">💼 LinkedIn</a>
-            <a class="btn btn-ghost" data-contact href="https://github.com/devanandk" target="_blank" rel="noopener">🐙 GitHub</a>
-            <button class="btn btn-ghost" id="download-resume">📜 Export Character Sheet (PDF)</button>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ===================== TERMINAL ===================== -->
-  <div class="terminal-overlay" id="terminal" aria-hidden="true" role="dialog" aria-label="Interactive terminal">
-    <div class="terminal">
-      <div class="term-bar">
-        <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
-        <span class="term-title">guest@devk — zsh</span>
-        <button id="term-close" aria-label="Close terminal">✕</button>
-      </div>
-      <div class="term-output" id="term-output"></div>
-      <div class="term-input-row">
-        <span class="term-prompt">guest@devk:~$</span>
-        <input id="term-input" type="text" autocomplete="off" spellcheck="false" aria-label="Terminal command input">
-      </div>
-    </div>
+    <button type="button" class="bar__mode" data-mode-toggle hidden>Plain view</button>
   </div>
+</header>
 
-  <!-- ===================== TOASTS ===================== -->
-  <div class="toast-host" id="toast-host" aria-live="polite"></div>
+<div class="stage" aria-hidden="true">
+  <div class="poster"></div>
+  <canvas id="room"></canvas>
+</div>
+<div class="scrim" aria-hidden="true"></div>
 
-  <!-- ===================== FOOTER ===================== -->
-  <footer class="footer">
-    <div class="container">
-      <p>© <span id="year"></span> Devanand K · Navi Mumbai, India</p>
-      <p class="mono">Crafted with vanilla HTML/CSS/JS · No frameworks were harmed ·
-        <button data-open-terminal style="color: var(--accent); font-family: inherit; font-size: inherit;">open terminal</button>
-      </p>
+<div class="pins" aria-hidden="true">
+  <span class="pin" data-pin="systems">Systems</span>
+  <span class="pin" data-pin="path">Career</span>
+  <span class="pin" data-pin="method">Method</span>
+  <span class="pin" data-pin="agents">Agents</span>
+  <span class="pin" data-pin="records">Records</span>
+  <span class="pin" data-pin="evidence">Numbers</span>
+  <span class="pin" data-pin="contact">Contact</span>
+  <span class="pin" data-pin="lamp">Switch day and night</span>
+</div>
+
+<main>
+  <section class="ch ch--hero" id="top" data-chapter="desk" data-side="left">
+    <div class="ch__text">
+      <h1>I architect banking systems and build them with AI agents.</h1>
+      <p class="lede">I&rsquo;m Devanand K, a technical architect with 14 years in enterprise software, the last ten in banking. My systems run lending, end-of-day operations and reporting for a bank&rsquo;s offices in more than 20 countries. I build them by agentic engineering: spec first, test first, and nothing merges until it passes review and tests.</p>
+      <p class="actions"><a class="btn" href="resume.html">View résumé</a> <a class="btn btn--quiet" href="#contact">Write to me</a></p>
+      <p class="hint">Scroll, or click an object in the room.</p>
     </div>
-  </footer>
+  </section>
 
-  <script src="assets/js/data.js"></script>
-  <script src="assets/js/game.js"></script>
-  <script src="assets/js/app.js"></script>
+  <section class="ch" id="systems" data-chapter="systems" data-side="right">
+    <div class="ch__text">
+      <h2>What I&rsquo;ve built at State Bank of India.</h2>
+      <p>I joined SBI&rsquo;s Global IT Centre in August 2016. I&rsquo;m the architect and lead developer of the five systems below, and the bank&rsquo;s offices in more than 20 countries use them.<span class="in-room"> The model shows each one as you read it.</span></p>
+      <ul class="works">
+        <li><b>LLMS and RLMS</b><br>I&rsquo;m the technical lead for the bank&rsquo;s in-house loan lifecycle systems: LLMS for corporate lending and RLMS for retail. They run on Kubernetes in the bank&rsquo;s private cloud. I wrote the financial calculation engine in Java.</li>
+        <li><b>EoD Automation Suite</b><br>I designed it and I lead its development. Agents on each server run the end-of-day jobs for core banking, treasury and trade finance.</li>
+        <li><b>Report Generation Engine</b><br>I built the engine that replaced Finacle reporting. It produces 700+ reports a day in PDF, Excel, Word, HTML and CSV, encrypted with AES-256.</li>
+        <li><b>ReDiS, the Report Distribution System</b><br>I designed the Java agent that runs on 100+ core banking and treasury servers. ReDiS has delivered more than 6 million reports to users in 24 countries.</li>
+        <li><b>Change Management Portal</b><br>I built the portal that 10+ banking applications use to review and approve IT changes. In 2026 I rebuilt it on Java and React, spec first, with agents.</li>
+      </ul>
+      <p>Around these I&rsquo;ve delivered work on Finacle core banking, trade finance, SWIFT payments, AML/CFT, and mobile and internet banking. I directed 7+ vendor teams, delivered to stakeholders in 15+ countries, and I handle the security audits, VA/PT closure and business-continuity drills for my systems.</p>
+      <p class="note">I&rsquo;ve named only the systems that are already on my public profile. I don&rsquo;t publish their code or their design.</p>
+    </div>
+  </section>
+
+  <section class="ch" id="path" data-chapter="path" data-side="left">
+    <div class="ch__text">
+      <h2>14 years in enterprise software.</h2>
+      <p>I&rsquo;ve spent ten of them in banking at SBI. Before that I implemented a pricing platform for Barclays Bank UK and built EDI integrations for Amazon and ASML.</p>
+      <ol class="roles" reversed>
+        <li><span class="when">Apr 2024 – Present</span><b>Deputy Manager (Systems)</b>, State Bank of India, Global IT Centre<br>I&rsquo;m the technical architect and lead for LLMS and RLMS, the bank&rsquo;s loan lifecycle systems, and for the EoD Automation Suite. I also handle their security audits, VA/PT closure, business-continuity drills and annual closing.</li>
+        <li><span class="when">Aug 2016 – Apr 2024</span><b>Assistant Manager (Systems)</b>, State Bank of India, Global IT Centre<br>I was the lead Java developer for software used in 20+ countries: Finacle core banking, trade finance, SWIFT payments, AML/CFT, and mobile and internet banking. I directed 7+ vendor teams and delivered to stakeholders in 15+ countries.</li>
+        <li><span class="when">May 2015 – Jul 2016</span><b>Software Engineer</b>, Zafin<br>I implemented the miRevenue product and pricing platform for Barclays Bank UK, and built its data-ingestion and financial-reporting services with Jasper Reports.</li>
+        <li><span class="when">Aug 2013 – Apr 2015</span><b>Software Engineer</b>, Faes Packaging Solutions<br>I built EDI and e-invoicing integrations for Amazon, ASML and Ariba (ANSI X12, cXML) on UltraESB; the ASML flow had zero production issues after go-live. I also built REST services, JMS queuing and document generation for StackAssist.</li>
+        <li><span class="when">Nov 2012 – Jul 2013</span><b>Software Engineer Trainee</b>, LXI Technologies<br>I built web applications in Java, PHP and MySQL, and passed the Oracle Java Programmer certification.</li>
+      </ol>
+      <dl class="tiers tiers--stack">
+        <div><dt>Languages and frameworks</dt><dd>Java, Spring Boot, Spring Cloud, TypeScript, React, Angular, Python, SQL, PL/SQL</dd></div>
+        <div><dt>Architecture</dt><dd>microservices, modular monoliths, REST APIs, gRPC, BPMN workflow engines, distributed agents, enterprise integration (ESB, JMS, EDI)</dd></div>
+        <div><dt>Data and reporting</dt><dd>Oracle 19c, Oracle GoldenGate, Liquibase, Infinispan, Jasper Reports, Apache Airflow, Apache Superset</dd></div>
+        <div><dt>Cloud and DevOps</dt><dd>Kubernetes, Docker, Podman, Helm, GitHub Actions, Jenkins, OpenTelemetry, SigNoz</dd></div>
+        <div><dt>Security and quality</dt><dd>secure SDLC, SAST and dependency scanning, secret scanning, VA/PT closure, architecture decision records, automated testing</dd></div>
+        <div><dt>Banking domain</dt><dd>Finacle core banking, loan lifecycle management, SWIFT payments, trade finance, AML/CFT compliance, end-of-day batch operations</dd></div>
+      </dl>
+      <p>I studied Computer Science and Engineering at Anna University, Chennai and graduated in 2012. My <a href="resume.html">résumé</a> has the rest.</p>
+    </div>
+  </section>
+
+  <section class="ch" id="method" data-chapter="method" data-side="left">
+    <div class="ch__text">
+      <h2>How I build: spec first, test first, then agents.</h2>
+      <p>This is agentic engineering as I practise it. AI agents write the code. I set the intent before they start, automated reviewers and tests check every change, and I decide what merges. I&rsquo;ve put 1,061 pull requests through these five steps.</p>
+      <ol class="steps">
+        <li><b>Spec.</b> Spec-driven development: I write down the problem, the constraints and how I&rsquo;ll know it&rsquo;s done. No code yet.</li>
+        <li><b>Plan.</b> I break the spec into tasks small enough for one agent to finish and test. I&rsquo;ve written 282 specs and plans so far.</li>
+        <li><b>Build.</b> Test-driven development: each task starts with a failing test or check that I set, and an agent writes code until it passes.</li>
+        <li><b>Review.</b> Two AI reviewers run in parallel, one for code and one for security, next to secret, static-analysis and dependency scanners. Anything rated medium or higher goes back to build.</li>
+        <li><b>Verify.</b> The build and the tests run again before I merge.</li>
+      </ol>
+      <p class="in-room">The marble run above my desk is this pipeline.<span class="in-motion"> Watch the fourth gate: sometimes it turns amber and sends a marble back.</span></p>
+    </div>
+  </section>
+
+  <section class="ch" id="agents" data-chapter="agents" data-side="right">
+    <div class="ch__text">
+      <h2>I orchestrate teams of agents and pick a model for every task.</h2>
+      <p>For each piece of work I decide how many agents it needs, which model each one runs and what check it has to pass.</p>
+      <dl class="tiers">
+        <div><dt>Scouts</dt><dd>Haiku. I use it to search the codebase and fetch context.</dd></div>
+        <div><dt>Workers</dt><dd>Sonnet. It implements the tasks in a plan.</dd></div>
+        <div><dt>Reviewers</dt><dd>Opus. It does code review, security review and architecture.</dd></div>
+      </dl>
+      <p>I start with the smallest thing that works: one tool call, then parallel calls, then one subagent, then several, then a scripted workflow. If a long run stops halfway, I resume it from git and the open pull request.</p>
+      <p>I&rsquo;ve used Claude Code since it was released in 2025, and Cursor, Windsurf, Antigravity, Gemini CLI, Jules and Copilot before and alongside it.</p>
+      <p>Outside the bank I&rsquo;ve built two LLM systems of my own:</p>
+      <ul class="works">
+        <li><b>Loan Underwriting Recommendation Engine</b><br>I built a decision-support prototype for personal-loan underwriting: deterministic policy checks run first, then an LLM drafts a recommendation grounded in a policy rubric, a regulatory corpus and past cases, with every input and output logged for replay.</li>
+        <li><b>Screenplay Production Workbench</b><br>I built an offline pipeline that parses Malayalam screenplays with a small local model split into narrow specialist agents, then produces production paperwork and translations into ten Indic languages.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ch" id="records" data-chapter="records" data-side="left">
+    <div class="ch__text">
+      <h2>I&rsquo;ve written 65 decision records and 282 specs and plans.</h2>
+      <p>When I choose a database, a framework or a service boundary, I write an architecture decision record: the options, my choice and the reason. There are 65 so far.<span class="in-room"> The bookcase next to this text holds one numbered volume for each of them, 01 to 65.</span></p>
+      <p>Context engineering works the same way. My instructions to the agents live in the repositories: 119 rule files, plus project guides, hooks, custom subagents, skills and commands. When I change a rule, it is a commit and it gets reviewed like code.</p>
+      <p>All of it lives in 28 repositories. 26 are private, and agents have committed to 23 of them.<span class="in-room"> They are the 28 boxes on the bottom shelf: locked when private, tagged green where an agent has worked.</span></p>
+      <dl class="ledger">
+        <div><dt>Architecture decision records</dt><dd>65</dd></div>
+        <div><dt>Specs and implementation plans</dt><dd>282</dd></div>
+        <div><dt>Rule files under version control</dt><dd>119</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="ch" id="evidence" data-chapter="evidence" data-side="left">
+    <div class="ch__text">
+      <h2>Two years of agentic engineering, in numbers.</h2>
+      <p>Between 21 December 2024 and 21 December 2026 I made 6,828 commits across 28 repositories and merged 1,111 pull requests. 5,761 of those commits were co-authored by Claude.</p>
+      <dl class="ledger">
+        <div><dt>Commits</dt><dd>6,828</dd></div>
+        <div><dt>Co-authored with an AI agent</dt><dd>5,761 <span>(84%)</span></dd></div>
+        <div><dt>Pull requests I opened</dt><dd>1,208</dd></div>
+        <div><dt>Pull requests merged</dt><dd>1,111</dd></div>
+        <div><dt>Repositories</dt><dd>28 <span>(26 private)</span></dd></div>
+        <div><dt>Days I committed, past twelve months</dt><dd>200</dd></div>
+      </dl>
+      <p>My busiest month was November 2026: 1,782 commits, 1,725 of them with an agent.</p>
+      <p class="note">These figures cover my GitHub account only. Most of my earlier work with these tools isn&rsquo;t marked as co-authored, so it isn&rsquo;t counted. 26 of the 28 repositories are private, so I show totals and no code.</p>
+    </div>
+  </section>
+
+  <section class="ch ch--last" id="contact" data-chapter="contact" data-side="right">
+    <div class="ch__text">
+      <h2>Write to me.</h2>
+      <p>Email is the fastest way to reach me. I&rsquo;m in Navi Mumbai, on India Standard Time.</p>
+      <ul class="links">
+        <li><span>Email</span><a href="mailto:devanand1234@gmail.com">devanand1234@gmail.com</a></li>
+        <li><span>LinkedIn</span><a href="https://linkedin.com/in/devanandkmenon" rel="me">linkedin.com/in/devanandkmenon</a></li>
+        <li><span>GitHub</span><a href="https://github.com/devanandk" rel="me">github.com/devanandk</a></li>
+        <li><span>Résumé</span><span class="links__set"><a href="resume.html">Read online</a> <a href="assets/resume/Devanand-K-Resume.pdf" download>Download PDF</a></span></li>
+      </ul>
+      <footer class="colophon">
+        <p>I measured these figures on 21 December 2026. The room is drawn live with three.js. The chair, the plant and the surface textures are CC0 assets from Poly Haven, and the typefaces are Archivo and Literata. No trackers, no cookies. <a href="credits.html">Credits and licences</a>.</p>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<nav class="timeline" aria-label="Chapters">
+  <ol>
+    <li><a href="#top" data-go="desk"><span class="n">1</span><span class="t">Desk</span></a></li>
+    <li><a href="#systems" data-go="systems"><span class="n">2</span><span class="t">Systems</span></a></li>
+    <li><a href="#path" data-go="path"><span class="n">3</span><span class="t">Career</span></a></li>
+    <li><a href="#method" data-go="method"><span class="n">4</span><span class="t">Method</span></a></li>
+    <li><a href="#agents" data-go="agents"><span class="n">5</span><span class="t">Agents</span></a></li>
+    <li><a href="#records" data-go="records"><span class="n">6</span><span class="t">Records</span></a></li>
+    <li><a href="#evidence" data-go="evidence"><span class="n">7</span><span class="t">Numbers</span></a></li>
+    <li><a href="#contact" data-go="contact"><span class="n">8</span><span class="t">Contact</span></a></li>
+  </ol>
+  <span class="timeline__mark"></span>
+</nav>
+<p class="loading" role="status" hidden></p>
+
+<script>(function(){var d=document.documentElement,q=function(s){return [].slice.call(document.querySelectorAll(s))};
+window.siteTheme=function(t,save){d.dataset.theme=t;q('[data-theme-set]').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-theme-set')===t))});
+if(save!==false){try{localStorage.setItem('theme',t)}catch(e){}}document.dispatchEvent(new CustomEvent('themechange',{detail:t}))};
+q('[data-theme-set]').forEach(function(b){b.addEventListener('click',function(){window.siteTheme(b.getAttribute('data-theme-set'))})});
+window.siteTheme(d.dataset.theme||'light',false);
+q('[data-print]').forEach(function(b){b.hidden=false;b.addEventListener('click',function(){print()})})})();</script>
+<script type="module" src="assets/js/site.js" onerror="document.documentElement.dataset.mode='lite'"></script>
+<script>setTimeout(function(){if(!window.__site){document.documentElement.dataset.mode='lite';window.__late=1}},4000)</script>
 </body>
 </html>
