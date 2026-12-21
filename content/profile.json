@@ -1,0 +1,397 @@
+{
+  "meta": {
+    "measuredOn": "2026-12-21",
+    "periodStart": "2024-12-21",
+    "periodEnd": "2026-12-21",
+    "note": "Single source of truth for the site, the résumé files and the GitHub profile README. Numbers under `evidence` were measured from GitHub commit history, pull requests and repository contents on `measuredOn`."
+  },
+  "person": {
+    "name": "Devanand K",
+    "headline": "Banking Technology Architect and Agentic Engineer",
+    "location": "Navi Mumbai, India",
+    "email": "devanand1234@gmail.com",
+    "linkedin": "linkedin.com/in/devanandkmenon",
+    "github": "github.com/devanandk",
+    "website": "devanandk.github.io",
+    "summary": "I'm a technical architect with 14 years in enterprise software, the last 10 at State Bank of India's Global IT Centre. I lead the bank's loan lifecycle systems (LLMS and RLMS) and designed its EoD Automation Suite, for offices in 20+ countries. Before SBI I implemented a pricing platform for Barclays Bank UK and built EDI integrations for Amazon and ASML. I practise agentic engineering: spec-driven and test-driven development with Claude Code agents, which I've used since the 2025 release. In the last two years, 5,761 of my 6,828 commits were co-authored by Claude and I merged 1,111 pull requests."
+  },
+  "evidence": {
+    "repositories": 28,
+    "privateRepositories": 26,
+    "repositoriesWithAgentCommits": 23,
+    "commits": 6828,
+    "agentCoauthoredCommits": 5761,
+    "agentSharePercent": 84,
+    "pullRequestsOpened": 1208,
+    "pullRequestsMerged": 1111,
+    "pullRequestsByAgent": 1061,
+    "decisionRecords": 65,
+    "specsAndPlans": 282,
+    "ruleFiles": 119,
+    "activeDays2026": 200,
+    "monthly": [
+      {
+        "month": "2025-01",
+        "commits": 0,
+        "agent": 0
+      },
+      {
+        "month": "2025-02",
+        "commits": 17,
+        "agent": 0
+      },
+      {
+        "month": "2025-03",
+        "commits": 47,
+        "agent": 0
+      },
+      {
+        "month": "2025-04",
+        "commits": 0,
+        "agent": 0
+      },
+      {
+        "month": "2025-05",
+        "commits": 13,
+        "agent": 0
+      },
+      {
+        "month": "2025-06",
+        "commits": 15,
+        "agent": 0
+      },
+      {
+        "month": "2025-07",
+        "commits": 123,
+        "agent": 0
+      },
+      {
+        "month": "2025-08",
+        "commits": 56,
+        "agent": 0
+      },
+      {
+        "month": "2025-09",
+        "commits": 10,
+        "agent": 1
+      },
+      {
+        "month": "2025-10",
+        "commits": 9,
+        "agent": 9
+      },
+      {
+        "month": "2025-11",
+        "commits": 9,
+        "agent": 0
+      },
+      {
+        "month": "2025-12",
+        "commits": 1,
+        "agent": 0
+      },
+      {
+        "month": "2026-01",
+        "commits": 23,
+        "agent": 0
+      },
+      {
+        "month": "2026-02",
+        "commits": 364,
+        "agent": 238
+      },
+      {
+        "month": "2026-03",
+        "commits": 701,
+        "agent": 595
+      },
+      {
+        "month": "2026-04",
+        "commits": 288,
+        "agent": 251
+      },
+      {
+        "month": "2026-05",
+        "commits": 245,
+        "agent": 220
+      },
+      {
+        "month": "2026-06",
+        "commits": 569,
+        "agent": 434
+      },
+      {
+        "month": "2026-07",
+        "commits": 604,
+        "agent": 461
+      },
+      {
+        "month": "2026-08",
+        "commits": 577,
+        "agent": 498
+      },
+      {
+        "month": "2026-09",
+        "commits": 73,
+        "agent": 63
+      },
+      {
+        "month": "2026-10",
+        "commits": 656,
+        "agent": 642
+      },
+      {
+        "month": "2026-11",
+        "commits": 1782,
+        "agent": 1725
+      },
+      {
+        "month": "2026-12",
+        "commits": 646,
+        "agent": 624
+      }
+    ]
+  },
+  "aiSdlc": {
+    "title": "Agentic Engineering (AI-SDLC)",
+    "bullets": [
+      "Practise agentic engineering with Claude Code: 5,761 of 6,828 commits (84%) across 23 repositories between December 2024 and December 2026 were co-authored by Claude; opened 1,208 pull requests and merged 1,111.",
+      "Adopted Claude Code at its 2025 release; before and alongside it used Cursor, Windsurf, Antigravity, Gemini CLI, Google Jules and GitHub Copilot.",
+      "Spec-driven development: wrote 282 specs and implementation plans and 65 architecture decision records before the code they cover.",
+      "Test-driven development: give each agent task a failing test or pass/fail check first, and re-run the build and tests before merging.",
+      "Orchestrate subagents by model tier: Haiku for search, Sonnet for implementation, Opus for code review, security review and architecture; resume long runs from git and pull-request state.",
+      "Put 1,061 pull requests through parallel AI code review and security review plus secret, static-analysis and dependency scanners; findings rated medium or higher are fixed before merge.",
+      "Context engineering: maintain 119 versioned rule files plus project guides, hooks, custom subagents, skills and commands, so every agent session starts from the same standards."
+    ]
+  },
+  "skills": [
+    {
+      "group": "Languages and frameworks",
+      "items": [
+        "Java",
+        "Spring Boot",
+        "Spring Cloud",
+        "TypeScript",
+        "React",
+        "Angular",
+        "Python",
+        "SQL",
+        "PL/SQL"
+      ]
+    },
+    {
+      "group": "Architecture",
+      "items": [
+        "microservices",
+        "modular monoliths",
+        "REST APIs",
+        "gRPC",
+        "BPMN workflow engines",
+        "distributed agents",
+        "enterprise integration (ESB, JMS, EDI)"
+      ]
+    },
+    {
+      "group": "Agentic engineering",
+      "items": [
+        "Claude Code",
+        "agentic engineering",
+        "spec-driven development",
+        "test-driven development (TDD)",
+        "subagent orchestration",
+        "context engineering",
+        "prompt engineering",
+        "AI code and security review",
+        "Model Context Protocol (MCP)",
+        "Cursor",
+        "Windsurf",
+        "Antigravity",
+        "Gemini CLI",
+        "GitHub Copilot",
+        "local LLMs (Ollama)",
+        "RAG"
+      ]
+    },
+    {
+      "group": "Data and reporting",
+      "items": [
+        "Oracle 19c",
+        "Oracle GoldenGate",
+        "Liquibase",
+        "Infinispan",
+        "Jasper Reports",
+        "Apache Airflow",
+        "Apache Superset"
+      ]
+    },
+    {
+      "group": "Cloud and DevOps",
+      "items": [
+        "Kubernetes",
+        "Docker",
+        "Podman",
+        "Helm",
+        "GitHub Actions",
+        "Jenkins",
+        "OpenTelemetry",
+        "SigNoz"
+      ]
+    },
+    {
+      "group": "Security and quality",
+      "items": [
+        "secure SDLC",
+        "SAST and dependency scanning",
+        "secret scanning",
+        "VA/PT closure",
+        "architecture decision records",
+        "automated testing"
+      ]
+    },
+    {
+      "group": "Banking domain",
+      "items": [
+        "Finacle core banking",
+        "loan lifecycle management",
+        "SWIFT payments",
+        "trade finance",
+        "AML/CFT compliance",
+        "end-of-day batch operations"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "org": "State Bank of India, Global IT Centre",
+      "location": "Navi Mumbai, India",
+      "title": "Deputy Manager (Systems)",
+      "period": "Apr 2024 – Present",
+      "bullets": [
+        "Lead the bank's in-house loan lifecycle systems for Foreign Offices: LLMS for corporate lending and RLMS for retail, running on Kubernetes in the bank's private cloud.",
+        "Designed the EoD Automation Suite and lead its development; it runs end-of-day operations for core banking, treasury and trade finance through agents on each server.",
+        "Wrote the LLMS financial calculation engine in Java.",
+        "Built the Report Generation Engine that replaced Finacle reporting: 700+ reports a day in PDF, Excel, Word, HTML and CSV, encrypted with AES-256.",
+        "Designed the Java agent for the Report Distribution System (ReDiS), running on 100+ core banking and treasury servers; ReDiS has delivered 6 million+ reports to users in 24 countries.",
+        "Built the Change Management Portal that 10+ banking applications use to review and approve IT changes; rebuilt it in 2026 on Java and React with spec-driven, agentic development.",
+        "Closed VA/PT findings and handled security audits, business-continuity drills and annual closing for these systems."
+      ],
+      "line": "I'm the technical architect and lead for LLMS and RLMS, the bank's loan lifecycle systems, and for the EoD Automation Suite. I also handle their security audits, VA/PT closure, business-continuity drills and annual closing."
+    },
+    {
+      "org": "State Bank of India, Global IT Centre",
+      "location": "Navi Mumbai, India",
+      "title": "Assistant Manager (Systems)",
+      "period": "Aug 2016 – Apr 2024",
+      "bullets": [
+        "Lead Java developer for software used across the bank's international network in 20+ countries.",
+        "Directed development by 7+ IT service provider teams and delivered to stakeholders in 15+ countries.",
+        "Delivered work on Finacle core banking, trade finance, SWIFT payments, AML/CFT, and mobile and internet banking."
+      ],
+      "line": "I was the lead Java developer for software used in 20+ countries: Finacle core banking, trade finance, SWIFT payments, AML/CFT, and mobile and internet banking. I directed 7+ vendor teams and delivered to stakeholders in 15+ countries."
+    },
+    {
+      "org": "Zafin",
+      "location": "Thiruvananthapuram, India",
+      "title": "Software Engineer",
+      "period": "May 2015 – Jul 2016",
+      "bullets": [
+        "Implemented miRevenue, a product and pricing platform, for Barclays Bank UK.",
+        "Built backend services for data ingestion and financial reporting, including customer and financial statements in Jasper Reports."
+      ],
+      "line": "I implemented the miRevenue product and pricing platform for Barclays Bank UK, and built its data-ingestion and financial-reporting services with Jasper Reports."
+    },
+    {
+      "org": "Faes Packaging Solutions",
+      "location": "Thiruvananthapuram, India",
+      "title": "Software Engineer",
+      "period": "Aug 2013 – Apr 2015",
+      "bullets": [
+        "Built EDI and e-invoicing integrations for Amazon, ASML and Ariba (ANSI X12, cXML) on UltraESB; the ASML e-invoicing flow had zero production issues after go-live.",
+        "Built REST services, JMS queuing and document generation for the StackAssist backend suite."
+      ],
+      "line": "I built EDI and e-invoicing integrations for Amazon, ASML and Ariba (ANSI X12, cXML) on UltraESB; the ASML flow had zero production issues after go-live. I also built REST services, JMS queuing and document generation for StackAssist."
+    },
+    {
+      "org": "LXI Technologies",
+      "location": "Palakkad, India",
+      "title": "Software Engineer Trainee",
+      "period": "Nov 2012 – Jul 2013",
+      "bullets": [
+        "Built web applications in Java (Spring, Hibernate), PHP and MySQL; earned the Oracle Certified Professional Java Programmer certification."
+      ],
+      "line": "I built web applications in Java, PHP and MySQL, and passed the Oracle Java Programmer certification."
+    }
+  ],
+  "systems": [
+    {
+      "name": "LLMS and RLMS",
+      "text": "I'm the technical lead for the bank's in-house loan lifecycle systems: LLMS for corporate lending and RLMS for retail. They run on Kubernetes in the bank's private cloud. I wrote the financial calculation engine in Java."
+    },
+    {
+      "name": "EoD Automation Suite",
+      "text": "I designed it and I lead its development. Agents on each server run the end-of-day jobs for core banking, treasury and trade finance."
+    },
+    {
+      "name": "Report Generation Engine",
+      "text": "I built the engine that replaced Finacle reporting. It produces 700+ reports a day in PDF, Excel, Word, HTML and CSV, encrypted with AES-256."
+    },
+    {
+      "name": "ReDiS, the Report Distribution System",
+      "text": "I designed the Java agent that runs on 100+ core banking and treasury servers. ReDiS has delivered more than 6 million reports to users in 24 countries."
+    },
+    {
+      "name": "Change Management Portal",
+      "text": "I built the portal that 10+ banking applications use to review and approve IT changes. In 2026 I rebuilt it on Java and React, spec first, with agents."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Loan Underwriting Recommendation Engine",
+      "kind": "Generative AI capstone, synthetic data",
+      "text": "Built a decision-support prototype for personal-loan underwriting: deterministic policy checks run first, then an LLM drafts a recommendation grounded in a policy rubric, a regulatory corpus and past cases, with every input and output logged for replay."
+    },
+    {
+      "name": "Screenplay Production Workbench",
+      "kind": "Local LLM pipeline",
+      "text": "Built an offline pipeline that parses Malayalam screenplays with a small local model split into narrow specialist agents, then produces production paperwork and translations into ten Indic languages."
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.E. Computer Science and Engineering",
+      "school": "Anna University, Chennai",
+      "period": "2008 – 2012"
+    }
+  ],
+  "certifications": [
+    "Oracle Certified Professional, Java SE 6 Programmer",
+    "Google Data Analytics Professional Certificate",
+    "Red Hat System Administration I and II (RH124, RH134)",
+    "ChatGPT Prompt Engineering for Developers",
+    "Pair Programming with a Large Language Model",
+    "Introduction to Generative AI",
+    "Introduction to Blockchain for Financial Services"
+  ],
+  "languages": [
+    {
+      "name": "Malayalam",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Full professional"
+    },
+    {
+      "name": "Hindi",
+      "level": "Full professional"
+    },
+    {
+      "name": "Tamil",
+      "level": "Limited working"
+    },
+    {
+      "name": "Sanskrit",
+      "level": "Elementary"
+    }
+  ]
+}

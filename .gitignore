@@ -103,3 +103,8 @@ debug.log
 .local/
 .localhost/
 localhost/
+
+# Design working files (brief, review captures, product notes): kept local, not published
+.impeccable/
+PRODUCT.md
+DESIGN.md

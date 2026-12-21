@@ -1,30 +1,53 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>404 — Area Not Discovered | Devanand K</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
-  <style>
-    body {
-      margin: 0; min-height: 100vh; display: grid; place-items: center;
-      background: #070b14; color: #e2e8f0; font-family: "JetBrains Mono", monospace;
-      text-align: center; padding: 24px;
-    }
-    h1 { font-family: "Space Grotesk", sans-serif; font-size: clamp(3rem, 10vw, 6rem); margin: 0; color: #22d3ee; }
-    p { color: #8ea0bf; }
-    a {
-      display: inline-block; margin-top: 18px; color: #070b14; background: #22d3ee;
-      padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 700;
-    }
-  </style>
+<meta charset="utf-8">
+<base href="/">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Devanand K</title>
+<meta name="description" content="That page is not here.">
+<link rel="canonical" href="https://devanandk.github.io/">
+<meta name="theme-color" content="#0f2a22">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Page not found · Devanand K">
+<meta property="og:description" content="That page is not here.">
+<meta property="og:url" content="https://devanandk.github.io/">
+<meta property="og:image" content="https://devanandk.github.io/assets/images/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/literata-var.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var d=document.documentElement,t,m;try{t=localStorage.getItem('theme');m=localStorage.getItem('mode')}catch(e){}
+if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.theme=t;
+if(d.hasAttribute('data-room')){var ok=location.protocol!=='file:'&&'WebGL2RenderingContext' in window&&!/[?&]lite\b/.test(location.search)&&!matchMedia('(prefers-reduced-data: reduce)').matches;
+d.dataset.mode=d.dataset.want=ok&&m!=='lite'?'room':'lite'}})();</script>
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
-<body>
-  <div>
-    <h1>404</h1>
-    <p>⚠️ You've wandered into an undiscovered area of the map.<br>No quests are available here.</p>
-    <a href="/">⟵ Fast travel to home base</a>
+<body class="doc">
+<a class="skip" href="#page">Skip to content</a>
+<header class="bar">
+  <a class="bar__name" href="./">Devanand K</a>
+  <div class="bar__tools">
+    <a class="bar__link" href="resume.html">Résumé</a>
+    <div class="seg" role="group" aria-label="Lighting">
+      <button type="button" data-theme-set="light" aria-pressed="false">Day</button>
+      <button type="button" data-theme-set="dark" aria-pressed="false">Night</button>
+    </div>
   </div>
+</header>
+<main class="page" id="page">
+  <h1>That page isn&rsquo;t in the room.</h1>
+  <p>The address may be old; this site was rebuilt in December 2026.</p>
+  <p class="actions"><a class="btn" href="./">Go to the room</a> <a class="btn btn--quiet" href="resume.html">View résumé</a></p>
+</main>
+<script>(function(){var d=document.documentElement,q=function(s){return [].slice.call(document.querySelectorAll(s))};
+window.siteTheme=function(t,save){d.dataset.theme=t;q('[data-theme-set]').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-theme-set')===t))});
+if(save!==false){try{localStorage.setItem('theme',t)}catch(e){}}document.dispatchEvent(new CustomEvent('themechange',{detail:t}))};
+q('[data-theme-set]').forEach(function(b){b.addEventListener('click',function(){window.siteTheme(b.getAttribute('data-theme-set'))})});
+window.siteTheme(d.dataset.theme||'light',false);
+q('[data-print]').forEach(function(b){b.hidden=false;b.addEventListener('click',function(){print()})})})();</script>
 </body>
 </html>

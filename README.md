@@ -1,51 +1,61 @@
-# 🎮 devanandk.github.io — Career Quest
+# devanandk.github.io
 
-An interactive, gamified portfolio for **Devanand K** — Banking Technologist, Enterprise
-Integration Specialist, Cloud-native Architect, and AI Explorer.
+My portfolio. It is a 3D study where every object is a piece of evidence about how I work:
+the commit chart on the monitor, the five-gate marble run, 65 numbered decision records on
+the shelf, an orrery of model tiers, and a scale model of the systems I've built.
 
 **Live site:** https://devanandk.github.io
 
-## The concept
+## How it works
 
-Instead of a static résumé page, the portfolio plays like a lightweight RPG:
+- `index.html` is a complete, readable page without JavaScript. With WebGL it becomes the
+  room: scrolling moves the camera from one object to the next and each object animates when
+  it is in focus. "Plain view" in the top bar switches the 3D off.
+- `resume.html` is the résumé as a web page, with a PDF download.
+- Day and night lighting follow the system theme and can be switched from the top bar or by
+  clicking the lamp.
+- Reduced-motion and reduced-data preferences are respected.
 
-- 🧬 **Character Sheet** — a hero card with class, level (13 = years of experience), guild and current quest
-- 🌳 **Skill Tree** — six expandable branches with skill levels
-- 🗺️ **Quest Log** — career history as quests (current role = active quest)
-- ⭐ **Side Quests** — projects as mission cards with rarity tiers (Legendary → Common)
-- 🏆 **Achievements & XP** — visitors earn XP and unlock achievements as they explore; progress persists in `localStorage`
-- 💻 **Easter eggs** — a hidden interactive terminal (press <kbd>`</kbd>), the Konami code, and more
+Everything is static and served by GitHub Pages (`.nojekyll`). Nothing is loaded from other
+domains, and there are no trackers.
 
-Everything remains fully readable as a normal portfolio — the game layer is optional flavor,
-not a gate.
+## One source of truth
 
-## Tech
-
-- Pure **HTML / CSS / vanilla JavaScript** — no frameworks, no build step
-- Served directly by **GitHub Pages** (`.nojekyll` disables the Jekyll pipeline)
-- Responsive, dark/light themes, `prefers-reduced-motion` respected, semantic markup + JSON-LD
-
-## Structure
+All facts and figures live in `content/profile.json`. The pages, the résumé PDF and the 3D
+scene read from it.
 
 ```
-index.html              # single-page app
-404.html                # themed "undiscovered area" page
-assets/css/style.css    # all styles (design tokens at the top)
-assets/js/data.js       # ✏️ ALL content lives here — edit this to update the site
-assets/js/game.js       # game engine: XP, levels, achievements, toasts, persistence
-assets/js/main.js       # rendering + interactions (skill tree, quest log, terminal…)
+content/profile.json     facts, figures and text shared by every page
+tools/build-site.cjs     writes index.html, resume.html, credits.html and 404.html
+tools/build-resume.cjs   writes the résumé (.docx, unpublished) and converts it to PDF
+tools/render-stills.cjs  re-renders the room stills and the link preview card from the live scene
+assets/js/room.js        the room: renderer, lighting, furniture, camera
+assets/js/pieces.js      the set pieces and their animations
+assets/js/site.js        scroll position, chapter line, lighting and view switches
+assets/css/site.css      one stylesheet for the room, the plain page and the résumé
+assets/lib/three.min.js  three.js r188, bundled by tools/three-entry.mjs
 ```
 
-## Updating content
-
-Edit `assets/js/data.js` — profile, skills, experience (quests), projects and achievements
-are all plain data objects. No other file needs to change for content updates.
-
-## Run locally
-
-Any static server works:
+## Updating
 
 ```bash
-python3 -m http.server 8000
-# → http://localhost:8000
+cd tools
+npm install            # first time only
+npm run build:site     # after editing content/profile.json or the templates
+npm run build:resume   # needs LibreOffice (soffice) for the PDF
+npm run build:three    # only when changing the three.js version
 ```
+
+To preview, serve the folder over HTTP (ES modules do not run from `file://`):
+
+```bash
+python3 -m http.server 8765
+```
+
+The editable résumé is written to `.local/resume/` and is not published. Only the PDF in
+`assets/resume/` is served.
+
+## Credits
+
+three.js (MIT). Chair, plant and surface textures from Poly Haven (CC0). Typefaces Archivo
+and Literata (SIL OFL 1.1). Details are in `credits.html`.

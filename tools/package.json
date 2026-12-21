@@ -1,0 +1,21 @@
+{
+  "name": "devanandk-site-tools",
+  "version": "1.0.0",
+  "description": "Build scripts for devanandk.github.io",
+  "scripts": {
+    "build:site": "node build-site.cjs",
+    "build:resume": "node build-resume.cjs",
+    "build:three": "esbuild three-entry.mjs --bundle --format=esm --minify --legal-comments=inline --target=es2022 --outfile=../assets/lib/three.min.js",
+    "build": "node build-site.cjs && node build-resume.cjs"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/literata": "^5.3.1",
+    "@gltf-transform/cli": "^4.5.1",
+    "docx": "^9.18.0",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  },
+  "private": true
+}

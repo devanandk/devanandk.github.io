@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credits · Devanand K</title>
+<meta name="description" content="Software, 3D assets and typefaces used on this site, with their licences.">
+<link rel="canonical" href="https://devanandk.github.io/credits.html">
+<meta name="theme-color" content="#0f2a22">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Credits · Devanand K">
+<meta property="og:description" content="Software, 3D assets and typefaces used on this site, with their licences.">
+<meta property="og:url" content="https://devanandk.github.io/credits.html">
+<meta property="og:image" content="https://devanandk.github.io/assets/images/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/literata-var.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var d=document.documentElement,t,m;try{t=localStorage.getItem('theme');m=localStorage.getItem('mode')}catch(e){}
+if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.theme=t;
+if(d.hasAttribute('data-room')){var ok=location.protocol!=='file:'&&'WebGL2RenderingContext' in window&&!/[?&]lite\b/.test(location.search)&&!matchMedia('(prefers-reduced-data: reduce)').matches;
+d.dataset.mode=d.dataset.want=ok&&m!=='lite'?'room':'lite'}})();</script>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="doc">
+<a class="skip" href="#page">Skip to content</a>
+<header class="bar">
+  <a class="bar__name" href="./">Devanand K</a>
+  <div class="bar__tools">
+    <a class="bar__link" href="resume.html">Résumé</a>
+    <div class="seg" role="group" aria-label="Lighting">
+      <button type="button" data-theme-set="light" aria-pressed="false">Day</button>
+      <button type="button" data-theme-set="dark" aria-pressed="false">Night</button>
+    </div>
+  </div>
+</header>
+<main class="page" id="page">
+  <h1>Credits</h1>
+  <p>I built this site with Claude Code, the same way I build everything else on it. Everything it loads is served from this domain.</p>
+  <h2>Software</h2>
+  <ul>
+    <li><a href="https://threejs.org/">three.js</a> r188, MIT licence. The licence text is at <a href="assets/lib/THREE-LICENSE.txt">assets/lib/THREE-LICENSE.txt</a>.</li>
+  </ul>
+  <h2>3D models and textures</h2>
+  <ul>
+    <li>Modern Arm Chair 01 and Potted Plant 04, from <a href="https://polyhaven.com/">Poly Haven</a>, CC0.</li>
+    <li>Herringbone Parquet, Oak Veneer 01, Painted Plaster Wall, Poly Wool Herringbone and Brown Leather textures, from Poly Haven, CC0.</li>
+    <li>Every other object in the room (the desk, the marble run, the orrery, the scale model, the books, the lamp) is built in code for this site.</li>
+  </ul>
+  <h2>Typefaces</h2>
+  <ul>
+    <li>Archivo, by Omnibus-Type, SIL Open Font Licence 1.1 (<a href="assets/fonts/Archivo-LICENSE.txt">licence</a>).</li>
+    <li>Literata, by TypeTogether, SIL Open Font Licence 1.1 (<a href="assets/fonts/Literata-LICENSE.txt">licence</a>).</li>
+  </ul>
+  <h2>Images</h2>
+  <ul>
+    <li>The still images of the room, including the link preview card, are renders of this site&rsquo;s own 3D scene.</li>
+  </ul>
+  <h2>Figures</h2>
+  <p>I measured the commit, pull-request and document counts on 21 December 2026 from my git history and repository contents. <a href="./#evidence">How I counted them</a>.</p>
+</main>
+<script>(function(){var d=document.documentElement,q=function(s){return [].slice.call(document.querySelectorAll(s))};
+window.siteTheme=function(t,save){d.dataset.theme=t;q('[data-theme-set]').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-theme-set')===t))});
+if(save!==false){try{localStorage.setItem('theme',t)}catch(e){}}document.dispatchEvent(new CustomEvent('themechange',{detail:t}))};
+q('[data-theme-set]').forEach(function(b){b.addEventListener('click',function(){window.siteTheme(b.getAttribute('data-theme-set'))})});
+window.siteTheme(d.dataset.theme||'light',false);
+q('[data-print]').forEach(function(b){b.hidden=false;b.addEventListener('click',function(){print()})})})();</script>
+</body>
+</html>
