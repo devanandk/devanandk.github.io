@@ -181,6 +181,11 @@ function chapters() {
     if (ev.metaKey || ev.ctrlKey || ev.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(ev.target.tagName)) return;
     const n = parseInt(ev.key, 10);
     if (n >= 1 && n <= sections.length) { ev.preventDefault(); go(n - 1); return; }   // number keys jump between chapters
+    if (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft') {                          // left and right step one chapter
+      const to = (roomy() ? chap : Math.max(0, active)) + (ev.key === 'ArrowRight' ? 1 : -1);
+      if (sections[to] && !ev.shiftKey) { ev.preventDefault(); go(to); }
+      return;
+    }
     if (!/^( |Spacebar|PageDown|PageUp|ArrowDown|ArrowUp|Home|End)$/.test(ev.key)) return;
     if (locked && roomy() && !(/^ /.test(ev.key) && ev.target.closest('a, button'))) ev.preventDefault(); else lastInput = performance.now();
   });
